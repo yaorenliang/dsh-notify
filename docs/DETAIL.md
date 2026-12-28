@@ -57,7 +57,7 @@ The Host owns one JSON document in the active profile directory (`~/.dsh/profile
 
 ## Requirements
 
-- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0`, Node `>=20`.
+- DeepSeek Harness `^0.3.0-rc.2 || ^0.4.0-rc.1`, Node `>=20`.
 - A Bark app on iOS for the phone channel (the server defaults to `https://api.day.app`).
 
 ## License

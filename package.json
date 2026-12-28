@@ -1,6 +1,6 @@
 {
   "name": "@yaorenliang/dsh-notify",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Unified notification plugin for DeepSeek Harness: browser notifications, sound, and Bark push over one event model.",
   "type": "module",
   "license": "MIT",
@@ -58,7 +58,7 @@
     }
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0",
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1",
     "node": ">=20"
   },
   "scripts": {

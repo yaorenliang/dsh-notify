@@ -2,6 +2,11 @@
 
 English | [中文](./CHANGELOG.zh.md)
 
+## 0.1.10 — 2026-12-28
+
+The DeepSeek Harness compatibility range now covers the current 0.3 and 0.4
+lines: `^0.3.0-rc.2 || ^0.4.0-rc.1`. Runtime behaviour is unchanged.
+
 ## 0.1.9 — 2026-11-17
 
 The plugin card in **Plugins** and in **Settings** now speaks the reader's

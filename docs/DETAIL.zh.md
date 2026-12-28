@@ -57,7 +57,7 @@ dsh plugin --profile web add @yaorenliang/dsh-notify
 
 ## 环境要求
 
-- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0`，Node `>=20`。
+- DeepSeek Harness `^0.3.0-rc.2 || ^0.4.0-rc.1`，Node `>=20`。
 - 手机通道需要 iOS 上的 Bark App（默认服务 `https://api.day.app`）。
 
 ## 许可
