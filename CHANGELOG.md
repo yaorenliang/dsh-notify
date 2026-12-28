@@ -5,7 +5,9 @@ English | [中文](./CHANGELOG.zh.md)
 ## 0.1.10 — 2026-12-28
 
 The DeepSeek Harness compatibility range now covers the current 0.3 and 0.4
-lines: `^0.3.0-rc.2 || ^0.4.0-rc.1`. Runtime behaviour is unchanged.
+lines: `^0.3.0-rc.2 || ^0.4.0-rc.1`. The settings switches now use the host's
+own switch geometry — a round capsule and round thumb that opt out of the
+global superellipse, the host's thumb and focus-ring tokens.
 
 ## 0.1.9 — 2026-11-17
 

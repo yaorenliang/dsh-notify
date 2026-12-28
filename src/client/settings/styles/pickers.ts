@@ -1,25 +1,30 @@
 /** The switch and the segmented control. */
 export const PICKERS = `.dn-switch {
+  box-sizing: border-box;
   position: relative;
   flex: 0 0 auto;
-  box-sizing: border-box;
   width: 36px;
   height: 20px;
   padding: 2px;
-  border: none;
+  border: 0;
   border-radius: 999px;
+  corner-shape: round;
   background: var(--dsw-alias-border-l3);
   cursor: pointer;
-  transition: background-color 0.12s ease;
 }
 
-.dn-switch--on {
+.dn-switch[aria-checked='true'] {
   background: var(--dsw-alias-brand-primary);
 }
 
 .dn-switch:disabled {
-  opacity: 0.5;
   cursor: default;
+  opacity: 0.5;
+}
+
+.dn-switch:focus-visible {
+  outline: var(--dsw-focus-ring-width) solid var(--dsw-focus-ring-color, var(--dsw-alias-state-business-primary));
+  outline-offset: 2px;
 }
 
 .dn-switch__thumb {
@@ -27,12 +32,17 @@ export const PICKERS = `.dn-switch {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: var(--dsw-alias-bg-layer-2);
-  transition: transform 0.12s ease;
+  corner-shape: round;
+  background: var(--dsw-alias-label-primary-foreground);
+  transition: transform 120ms ease;
 }
 
-.dn-switch--on .dn-switch__thumb {
-  transform: translate(16px);
+.dn-switch[aria-checked='false'] .dn-switch__thumb {
+  background: var(--dsw-alias-switch-thumb);
+}
+
+.dn-switch[aria-checked='true'] .dn-switch__thumb {
+  transform: translateX(16px);
 }
 
 .dn-segmented {

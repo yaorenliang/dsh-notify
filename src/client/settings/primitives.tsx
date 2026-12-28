@@ -27,7 +27,7 @@ export function Switch({ checked, label, disabled, onChange }: SwitchProps): Rea
       aria-checked={checked}
       aria-label={label}
       disabled={disabled === true}
-      className={checked ? 'dn-switch dn-switch--on' : 'dn-switch'}
+      className="dn-switch"
       onClick={() => onChange(!checked)}
     >
       <span className="dn-switch__thumb" />
